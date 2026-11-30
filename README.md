@@ -15,6 +15,7 @@ Bright white pages are hard on your eyes when you stare at them all day. Turndow
 | Google Play Console | All pages |
 | App Store Connect | All pages |
 | Okta | All pages on `*.okta.com` |
+| Artificial Analysis | All pages on `artificialanalysis.ai` |
 | Gmail | Only the parts that stay white in Gmail's own dark theme: the loading screen and the opened-message view |
 
 For Gmail, turn on one of Gmail's dark themes first. The extension then fills in the parts that theme leaves white.

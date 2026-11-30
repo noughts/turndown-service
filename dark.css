@@ -76,7 +76,8 @@ banner,
   background-color: rgba(255, 255, 255, 0.6) !important;
 }
 
-/* 右上の組織のロゴは透明な背景に暗い文字なので、ページと一緒に反転したままにして明るい文字で見せる */
-img[src*='/ac/images/logo.gif'] {
+/* App Store Connect の組織ロゴと Artificial Analysis のグラフロゴは、暗い文字をページと一緒に反転させる */
+img[src*='/ac/images/logo.gif'],
+img[src='/img/chart-logo.svg'][alt='Artificial Analysis logo'] {
   filter: none !important;
 }
