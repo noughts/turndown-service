@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Turndown Service",
   "version": "0.9.0",
-  "description": "Darkens sites with no dark mode (Docs, Sheets, Slides, Apps Script, Play Console, App Store Connect, Okta) and white parts of Gmail.",
+  "description": "Darkens Docs, Sheets, Slides, Apps Script, Play Console, App Store Connect, Okta, Artificial Analysis, and white parts of Gmail.",
   "icons": {
     "16": "icons/16.png",
     "48": "icons/48.png",
@@ -27,7 +27,8 @@
         "https://play.google.com/console/*",
         "https://appstoreconnect.apple.com/*",
         "https://script.google.com/home*",
-        "https://script.google.com/u/*/home*"
+        "https://script.google.com/u/*/home*",
+        "https://artificialanalysis.ai/*"
       ],
       "css": ["dark.css"]
     },
